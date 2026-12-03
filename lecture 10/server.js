@@ -11,12 +11,12 @@ const students=[
     {rollNo:2, name:"Khushi", section:"BCA-D"},
     {rollNo:3, name:"Amisha", section:"BCA-D"},
     {rollNo:4, name:"Yugma", section:"BCA-D"},
-    {rollNo:5, name:"Pala", section:"BCA-D"}
+    {rollNo:5, name:"Palak", section:"BCA-D"}
 ]
 ////////Read Operation
 app.get("/students",(req,res)=>{
     res.json(students)
-})
+}) 
 //REad operation with id
 app.get("/students/:rollNo",(req,res)=>{
     const id=req.params.rollNo;
